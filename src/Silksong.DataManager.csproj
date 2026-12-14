@@ -37,7 +37,7 @@
     </PackageReference>
     <PackageReference Include="UnityEngine.Modules" Version="6000.0.50" IncludeAssets="compile" />
     <PackageReference Include="Silksong.GameLibs" Version="*-*" PrivateAssets="all" />
-    <PackageReference Include="CSharpier.MsBuild" Version="1.4.1" PrivateAssets="all" />
+    <PackageReference Include="CSharpier.MsBuild" Version="1.4.3" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
     <Folder Remove="../thunderstore/tmp;../thunderstore/dist" />
